@@ -13,6 +13,9 @@
     <a href="https://www.linkedin.com/in/prashant-kumar-b37515434/">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
+    <a href="https://aistudio.google.com/apps/58003a16-90fe-4ee8-bdcc-592985411631?showPreview=true&showAssistant=true">
+      <img src="https://img.shields.io/badge/MASTERMIND-Live%20App-0E75B6?style=for-the-badge&logo=google&logoColor=white" alt="MASTERMIND App" />
+    </a>
     <a href="mailto:oceanpacific544@gmail.com">
       <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
@@ -24,7 +27,7 @@
 
 ## About Me
 
-- 🔭 **Currently building:** [Forensics Website](https://github.com/oceanpacific544-eng/forensics)
+- 🔭 **Currently building:** [Forensics Website](https://github.com/oceanpacific544-eng/forensics) & **MASTERMIND** ([AI Studio Preview](https://aistudio.google.com/apps/58003a16-90fe-4ee8-bdcc-592985411631?showPreview=true&showAssistant=true))
 - 🌱 **Currently learning:** Operating Systems (kernel concepts, processes, memory & security)
 - 📝 **Writing on:** Hacking, DFIR, and hacker life *(add your publication/blog link here)*
 - 💬 **Ask me about:** Full-stack architecture, web apps, and practical security mindset
@@ -35,6 +38,11 @@
 ---
 
 ## Live Web & Deployment
+
+| Project | Live / Preview Link | Status | Notes |
+| :--- | :--- | :--- | :--- |
+| **MASTERMIND Forensics Platform** | [Google AI Studio App](https://aistudio.google.com/apps/58003a16-90fe-4ee8-bdcc-592985411631?showPreview=true&showAssistant=true) | Ready (Published) | Paste full custom/App URL once copied |
+| **Source Code** | [GitHub Forensics Repo](https://github.com/oceanpacific544-eng/forensics) | Active | Keep `.env` & API keys out of Git |
 
 Want to take a web project from local code to a live URL? Here is the workflow I use for shipping and verifying deployments:
 
