@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Prashant</h1>
-<h1 align="center">Hi 👋, I'm Prashant</h1>
+
 <h3 align="center">A passionate Full Stacks developer from India and also passionate in Ethical hacking</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=prashant&label=Profile%20views&color=0e75b6&style=flat" alt="prashant" /> </p>
